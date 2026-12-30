@@ -17,36 +17,6 @@ Detail-oriented developer and designer building responsive, accessible, performa
 - Creating key visuals, website assets, web banners, ad creatives, animations and motion graphics that grab attention, drive engagement and boost conversions
 ---
 
-## 🛠 Tech Stack
-
-**Languages**
-
-<img src="https://go-skill-icons.vercel.app/api/icons?i=ts,js,html" /> <img src="https://skillicons.dev/icons?i=css" /> <img src="https://go-skill-icons.vercel.app/api/icons?i=graphql,json" /> <img src="assets/liquid.svg" width="48" height="48" />
-
-**Frontend & E-commerce**
-
-<img src="https://go-skill-icons.vercel.app/api/icons?i=react,vite,tailwind,leaflet,shopify" />
-
-**Backend & Databases**
-
-<img src="https://go-skill-icons.vercel.app/api/icons?i=nodejs,workers,supabase,postgres" />
-
-**Platforms & APIs**
-
-<img src="https://go-skill-icons.vercel.app/api/icons?i=cloudflare,vercel,jwt,resend,googlecloud" /> <img src="assets/google-business.svg" width="48" height="48" />
-
-**Dev Tools**
-
-<img src="https://go-skill-icons.vercel.app/api/icons?i=git,github,vscode,lighthouse,claude,codex" />
-
----
-
-## 🎨 Design Tools
-
-<img src="https://go-skill-icons.vercel.app/api/icons?i=figma,ps,ai,ae,blender" />
-
----
-
 <div align="center">
 
 💬 Have a project in mind? Let's design and build it together.
